@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Web Bán Bơ</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="Trangchu.js"></script>
+</head>
+
+<body onload="addTabFocus()">
+
+<a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+<header>
+    <h1>🥑 CỬA HÀNG BƠ TƯƠI</h1>
+
+    <p class="gioithieu">
+        Chuyên cung cấp các loại bơ sạch, tươi ngon và chất lượng cao
+        từ những nông trại uy tín tại Việt Nam.
+    </p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Trang chủ</a></li>
+        <li><a href="gioithieu.html">Giới thiệu</a></li>
+        <li><a href="sanpham.html">Sản phẩm</a></li>
+        <li><a href="lienhe.html">Liên hệ</a></li>
+    </ul>
+</nav>
+
+<main id="main-content">
+
+    <section>
+        <h2>Giới thiệu cửa hàng</h2>
+
+        <p>
+            Cửa hàng chúng tôi chuyên phân phối nhiều loại bơ nổi tiếng
+            với chất lượng thơm ngon, giàu dinh dưỡng và an toàn cho sức khỏe.
+        </p>
+    </section>
+
+    <section>
+        <h2>Sản phẩm nổi bật</h2>
+
+        <div id="image">
+            Hover over an image below to display here.
+        </div>
+
+        <div class="product-grid">
+
+            <div class="sanpham">
+                <h3>🥑 Bơ sáp Đắk Lắk</h3>
+                <img src="https://nongsandungha.com/wp-content/uploads/2024/07/bo-booth-nong-san-dung-ha.jpg"
+                     alt="Bơ sáp Đắk Lắk"
+                     onmouseover="upDate(this)"
+                     onmouseleave="undo()"
+                     onfocus="upDate(this)"
+                     onblur="undo()">
+                <p class="gia">Giá: 85.000 VNĐ/kg</p>
+            </div>
+
+            <div class="sanpham">
+                <h3>🥑 Bơ Booth</h3>
+                <img src="https://nongsandungha.com/wp-content/uploads/2024/07/bo-sap-nong-san-dung-ha-gia-tot.jpg"
+                     alt="Bơ Booth"
+                     onmouseover="upDate(this)"
+                     onmouseleave="undo()"
+                     onfocus="upDate(this)"
+                     onblur="undo()">
+                <p class="gia">Giá: 100.000 VNĐ/kg</p>
+            </div>
+
+            <div class="sanpham">
+                <h3>🥑 Bơ 034</h3>
+                <img src="https://nongsandungha.com/wp-content/uploads/2021/06/bo-min.jpg"
+                     alt="Bơ 034"
+                     onmouseover="upDate(this)"
+                     onmouseleave="undo()"
+                     onfocus="upDate(this)"
+                     onblur="undo()">
+                <p class="gia">Giá: 80.000 VNĐ/kg</p>
+            </div>
+
+            <div class="sanpham">
+                <h3>🥑 Bơ Năm lóng</h3>
+                <img src="https://www.cayantrai.org/wp-content/uploads/2020/11/bo-nam-long-vinacado-1024x640-768x576.jpg"
+                     alt="Bơ Năm lóng"
+                     onmouseover="upDate(this)"
+                     onmouseleave="undo()"
+                     onfocus="upDate(this)"
+                     onblur="undo()">
+                <p class="gia">Giá: 90.000 VNĐ/kg</p>
+            </div>
+
+            <div class="sanpham">
+                <h3>🥑 Bơ Hass</h3>
+                <img src="https://cdn2.fptshop.com.vn/unsafe/Uploads/images/tin-tuc/174886/Originals/bo-sap-5.jpg"
+                     alt="Bơ Hass"
+                     onmouseover="upDate(this)"
+                     onmouseleave="undo()"
+                     onfocus="upDate(this)"
+                     onblur="undo()">
+                <p class="gia">Giá: 130.000 VNĐ/kg</p>
+            </div>
+
+            <div class="sanpham">
+                <h3>🥑 Bơ Tứ Quý</h3>
+                <img src="https://cdn2.fptshop.com.vn/unsafe/Uploads/images/tin-tuc/174886/Originals/bo-sap-10.jpg"
+                     alt="Bơ Tứ Quý"
+                     onmouseover="upDate(this)"
+                     onmouseleave="undo()"
+                     onfocus="upDate(this)"
+                     onblur="undo()">
+                <p class="gia">Giá: 75.000 VNĐ/kg</p>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 CỬA HÀNG BƠ TƯƠI</p>
+</footer>
+
+</body>
+</html>

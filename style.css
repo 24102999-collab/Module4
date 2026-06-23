@@ -1,0 +1,244 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    background-color: #f5fff0;
+}
+
+/* SKIP LINK (Chuyển đến nội dung chính) */
+.skip-link{
+    position:absolute;
+    top:-60px;
+    left:20px;
+    background:#c8e6c9;
+    color:#1b5e20;
+    padding:10px 15px;
+    border-radius:8px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.skip-link:focus{
+    top:10px;
+    outline:3px solid #2e7d32;
+}
+
+.banner{
+    width:100%;
+    max-height:400px;
+    object-fit:cover;
+    margin-top:10px;
+    border:none;
+    padding:0;
+    border-radius:15px;
+}
+
+
+/* HEADER */
+header{
+    background-color: #dff5d8;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* NAV (inline-block + 80%) */
+nav{
+    width:80%;
+    display:block;
+    background:#81c784;
+    padding:15px;
+    border-radius:10px;
+    margin:0 auto;     
+}
+/* NAV IMAGE (chỉ ảnh trong nav - selector hậu duệ) */
+nav img {
+    width: 10%;
+}
+
+/* NAV MENU */
+nav ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+}
+
+/* ❗ COMMENT li theo yêu cầu */
+ /*
+nav li{
+    display: inline-block;
+    width: 150px;
+    text-align: center;
+}
+*/
+
+nav a{
+    color: #0b3d0b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: yellow;
+}
+
+/* MAIN (có id để skip link hoạt động) */
+main#main-content{
+    background-color: #ffffff;
+    font-size: 18px;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+/* CHỈ ẢNH TRONG GRID (selector hậu duệ) */
+.product-grid img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+/* FLEX */
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* FOOTER */
+footer{
+    background-color: #c8e6c9;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+/* TEXT */
+h1{
+    text-align: center;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #1b5e20;
+}
+
+h2{
+    color: #2e7d32;
+}
+
+h3{
+    color: #388e3c;
+}
+
+p{
+    line-height: 1.8;
+}
+
+/* INTRO */
+.gioithieu{
+    text-align: center;
+}
+
+/* PRODUCT BOX */
+.sanpham{
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+
+/* GLOBAL IMG */
+img{
+    display: block;
+    margin: 10px auto;
+    border: 3px solid #2e7d32;
+    padding: 8px;
+    border-radius: 12px;
+}
+
+img:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+.sanpham:nth-child(even) img {
+    border-radius: 20px;
+}
+
+.sanpham:nth-child(odd) img {
+    border-radius: 10px;
+}
+
+/* PRICE */
+.gia{
+    color: #d32f2f;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* VALUES */
+.values {
+    background: #f1f8e9;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.value-item {
+    background: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border-left: 5px solid #2e7d32;
+}
+
+.values h2 {
+    color: #2e7d32;
+}
+
+.value-item h3 {
+    margin: 0 0 8px 0;
+    color: #1b5e20;
+}  
+
+
+#image{
+    width: 90%;
+    height: 450px;
+
+    margin: 20px auto;
+    padding: 20px;
+
+    border: 3px solid #4CAF50;
+    border-radius: 10px;
+
+    background-color: #ffffff;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
